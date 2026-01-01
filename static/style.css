@@ -1,0 +1,90 @@
+/* --- static/styles.css --- */
+
+
+body {
+    font-family: 'Poppins', sans-serif; 
+   
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; 
+}
+
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+    width: 100%;
+    max-width: 400px; 
+    text-align: center; 
+}
+
+
+h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #4a00e0; 
+}
+
+
+label {
+    display: block;
+    text-align: left; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #764ba2; /* Warna border saat diklik */
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #4a00e0, #8e2de2); 
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 5px 15px rgba(74, 0, 224, 0.4);
+}
+
+
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    
+    background-color: #d4edda;
+    color: #155724;
+    border: 2px solid #c3e6cb;
+}
